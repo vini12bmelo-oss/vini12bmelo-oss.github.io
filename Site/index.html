@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pou Estourado</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+    nav {
+      background-color: #222;
+      padding: 15px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    h1 {
+      margin-top: 50px;
+    }
+    button {
+      font-size: 2em;
+      padding: 20px 40px;
+      border: none;
+      border-radius: 10px;
+      background-color: #e91e63;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #d81b60;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Pou Estourado</a>
+    <a href="comunidade.html">Comunidade</a>
+  </nav>
+
+  <h1>🔥 Pou Estourado 🔥</h1>
+  <button onclick="playSound()">Pou Estourado 🔊</button>
+
+  <audio id="pouSound">
+    <source src="https://www.myinstants.com/media/sounds/pou-estourado.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio HTML5.
+  </audio>
+
+  <script>
+    function playSound() {
+      const audio = document.getElementById('pouSound');
+      audio.currentTime = 0;
+      audio.play();
+    }
+  </script>
+</body>
+</html>
